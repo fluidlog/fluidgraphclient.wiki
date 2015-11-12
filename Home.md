@@ -5,7 +5,7 @@ To install fluidgraphclient :
 
 `git clone --recursive https://github.com/fluidlog/fluidgraphclient.git`
 
-* --recursive, install fluidgraph library automatically.
+"--recursive" option allow to install fluidgraph library automatically.
 
 ## Explanation
 
