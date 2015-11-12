@@ -8,6 +8,7 @@ To install fluidgraphclient :
 ## Explanation
 
 This client use fluidgraph library functions to load a graph or create a graph from scratch.
+To understand fluidgraph library, please go to https://github.com/fluidlog/fluidgraph repository.
 
 ## New graph
 
