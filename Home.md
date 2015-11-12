@@ -1,4 +1,4 @@
 # Welcome to the fluidgraphclient wiki!
 
 ## Installation
-To install fluidgraphclient : git clone https://github.com/fluidlog/fluidgraphclient.git
+To install fluidgraphclient : git clone --recursive https://github.com/fluidlog/fluidgraphclient.git
