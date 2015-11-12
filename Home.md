@@ -11,3 +11,4 @@ This client use fluidgraph library functions to load a graph or create a graph f
 
 ## New graph
 
+![](https://raw.githubusercontent.com/fluidlog/fluidgraphclient/master/Demo_first_graph_github_wiki.png)
