@@ -26,4 +26,6 @@ To understand fluidgraph library, please go to https://github.com/fluidlog/fluid
 
 ## help
 
+Please read the documentation of the client in the help menu at the top right of the screen
+
 ![](https://raw.githubusercontent.com/fluidlog/fluidgraphclient/master/Fluidgraphclient_help.png)
