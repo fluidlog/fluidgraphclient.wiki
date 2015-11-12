@@ -8,7 +8,8 @@ git clone --recursive https://github.com/fluidlog/fluidgraphclient.git
 git submodule foreach git pull origin master
 ```
 
-"--recursive" option allow to install fluidgraph library automatically.
+"--recursive" option allow to install fluidgraph library automatically
+The second line allow to get the last version of fluidgraph module.
 
 ## Explanation
 
@@ -22,3 +23,7 @@ To understand fluidgraph library, please go to https://github.com/fluidlog/fluid
 ## Demo graph (when you start)
 
 ![](https://raw.githubusercontent.com/fluidlog/fluidgraphclient/master/Demo_first_graph_github_wiki.png)
+
+## help
+
+![](https://raw.githubusercontent.com/fluidlog/fluidgraphclient/master/Fluidgraphclient_help.png)
