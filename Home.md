@@ -5,6 +5,7 @@ To install fluidgraphclient :
 
 ```html
 git clone --recursive https://github.com/fluidlog/fluidgraphclient.git
+cd fluidgraphclient
 git submodule foreach git pull origin master
 ```
 
