@@ -24,7 +24,7 @@ git submodule foreach git pull origin master
 
 ```html
 cd fluidgraph
-#If you did a commit, you can retrieve it on master : 
+#If you did a commit, you can retrieve it on master doing : 
 #git cherry-pick <commit number>
 git checkout master
 git status
