@@ -12,6 +12,18 @@ git submodule foreach git pull origin master
 "--recursive" option allow to install fluidgraph library automatically
 The second line allow to get the last version of fluidgraph module.
 
+## If you want to commit fluidgraph submodule
+
+```html
+cd fluidgraph
+If you did a commit, you can retreive it on master branch doing : git cherry-pick <numer of the commit>
+git checkout master
+git status
+git add...
+git commit ...
+git push ...
+```
+
 ## Explanation
 
 This client use fluidgraph library functions to load a graph or create a graph from scratch.
