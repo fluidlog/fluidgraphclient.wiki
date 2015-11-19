@@ -23,7 +23,7 @@ git submodule foreach git pull origin master
 ## If you want to commit fluidgraph submodule
 
 ```html
-cd fluidgraph
+cd fluidgraphclient/assets/fluidgraph
 #If you did a commit, you can retrieve it on master doing : 
 #git cherry-pick <commit number>
 git checkout master
